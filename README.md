@@ -14,4 +14,4 @@ python -m unittest discover -s tests -v
 ```
 
 ## Automação & Planilhas Customizadas
-https://potentially-harold-starts-blessed.trycloudflare.com/
+Solicite integração ou automação sob medida em hermesamoraa@gmail.com
